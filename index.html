@@ -5,12 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CatatUang — Catat pengeluaran, data tersimpan di Drive kamu sendiri</title>
 <meta name="description" content="CatatUang adalah aplikasi pencatat keuangan berbahasa Indonesia. Tanpa iklan, tanpa paywall. Datamu tersimpan di Google Drive kamu sendiri — bukan di server kami.">
+<link rel="icon" type="image/png" href="logo.png">
   <meta name="google-site-verification" content="FBNneWub-nJYF2jVxPqIc7udZ-4eHSquSiQ_RpQEPD4" />
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; color: #1b1c22; background: #fff; line-height: 1.6; }
   header { background: #ffd21f; padding: 56px 20px 48px; text-align: center; }
   header h1 { margin: 0; font-size: 2.4em; }
   header p { margin: 12px auto 0; max-width: 560px; font-size: 1.15em; }
+  .logo { width: 140px; height: 140px; border-radius: 32px; box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+  .download-btn { display: inline-block; margin-top: 28px; background: #1b1c22; color: #fff; font-weight: 700; font-size: 1.1em; text-decoration: none; padding: 14px 32px; border-radius: 999px; }
+  .download-btn:hover { background: #000; }
+  .version { margin-top: 12px; font-size: 0.9em; color: #3d3a2a; }
+  .sha { margin: 6px auto 0; max-width: 560px; font-size: 0.75em; color: #5c583f; word-break: break-all; }
   main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
   h2 { margin-top: 40px; }
   .card { background: #f6f6f8; border-radius: 12px; padding: 20px; margin: 16px 0; }
@@ -21,8 +27,12 @@
 </head>
 <body>
 <header>
+  <img class="logo" src="logo.png" alt="Logo CatatUang">
   <h1>CatatUang</h1>
   <p>Catat pengeluaran dan pemasukan dalam bahasa Indonesia. Tanpa iklan, tanpa paywall — dan datamu tersimpan di Google Drive kamu sendiri.</p>
+  <a class="download-btn" href="https://github.com/momov2/catatuang-site/releases/download/v2.1.27/catatuang-v2.1.27.apk">Unduh CatatUang untuk Android</a>
+  <p class="version">Versi 2.1.27 &bull; &plusmn;61 MB &bull; Android 8.0+ &bull; Gratis</p>
+  <p class="sha">SHA-256: 0a85f2bcd490e8bcf6701ed59f268736c6c534b34fc1ca7af5197c3bc7542efe</p>
 </header>
 <main>
   <h2>Tentang CatatUang</h2>
