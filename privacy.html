@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi — CatatUang</title>
+<meta name="description" content="Kebijakan Privasi aplikasi CatatUang: data keuanganmu tersimpan di Google Drive kamu sendiri, bukan di server kami.">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; color: #1b1c22; background: #fff; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 1.8em; }
+  h2 { margin-top: 32px; }
+  footer { text-align: center; color: #666; padding: 24px 20px 40px; font-size: 0.9em; }
+  a { color: #2e7fe1; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kebijakan Privasi CatatUang</h1>
+  <p><em>Terakhir diperbarui: 7 Desember 2026.</em></p>
+
+  <p>CatatUang adalah aplikasi pencatat keuangan untuk Android. Kebijakan ini menjelaskan data apa yang diakses aplikasi, untuk apa, dan bagaimana kamu bisa menghapusnya.</p>
+
+  <h2>1. Prinsip utama: datamu tidak pernah sampai ke kami</h2>
+  <p>CatatUang <strong>tidak memiliki server</strong>. Aplikasi tidak mengirim, menyimpan, menjual, atau membagikan data keuanganmu kepada pengembang atau pihak ketiga mana pun. Semua data keuanganmu tersimpan di dua tempat yang kamu kendalikan: di HP kamu sendiri, dan — kalau kamu masuk dengan akun Google — sebagai cadangan di Google Drive kamu sendiri.</p>
+
+  <h2>2. Data yang diakses aplikasi</h2>
+  <p><strong>Akun Google (untuk masuk dan cadangan).</strong> Saat kamu masuk, aplikasi menerima nama dan alamat email akun Google yang kamu pilih, hanya untuk menampilkan siapa yang masuk dan untuk mengakses Google Drive kamu. Aplikasi meminta dua izin Drive:</p>
+  <ul>
+    <li><strong>drive.appdata</strong> — menyimpan cadangan data keuanganmu di folder tersembunyi milik aplikasi di Drive kamu. Folder ini hanya bisa dibaca oleh aplikasi CatatUang; aplikasi lain tidak bisa melihat isinya.</li>
+    <li><strong>drive.readonly</strong> — membaca folder <strong>CatatUang</strong> yang kelihatan di Drive kamu, khusus untuk Konektor Muse (lihat bagian 3). Izin ini hanya membaca; aplikasi tidak bisa mengubah atau menghapus file apa pun di luar folder aplikasi lewat izin ini.</li>
+  </ul>
+  <p><strong>Data keuangan yang kamu catat.</strong> Transaksi, dompet, anggaran, target, dan utang yang kamu masukkan ke aplikasi tersimpan di HP kamu dan — kalau sinkronisasi aktif — di cadangan Drive kamu seperti dijelaskan di atas.</p>
+  <p><strong>Tidak ada iklan, tidak ada analitik.</strong> Aplikasi tidak menampilkan iklan dan tidak memakai layanan pelacak atau analitik pihak ketiga.</p>
+
+  <h2>3. Konektor Muse</h2>
+  <p>Kalau kamu mengaktifkan Konektor Muse di Pengaturan, aplikasi memakai folder <strong>CatatUang</strong> yang kelihatan di Drive kamu sebagai jembatan dengan Muse (asisten AI kamu):</p>
+  <ul>
+    <li>Muse menulis file catatan di subfolder <strong>inbox</strong>; aplikasi membacanya dan mencatatnya sebagai transaksi, lalu menghapus file itu sesudah berhasil diimpor.</li>
+    <li>Aplikasi menulis salinan data terbarumu di <strong>mirror/catatUang-data.json</strong> supaya Muse bisa membacanya dan menjawab pertanyaanmu tentang pengeluaran.</li>
+    <li>Setiap pengguna menyambungkan Drive-nya sendiri ke Muse-nya sendiri. Jembatan ini tidak pernah mengirim data dari satu pengguna ke pengguna lain, dan tidak ada data yang melewati server kami — karena memang tidak ada server.</li>
+  </ul>
+  <p>Konektor ini tidak aktif sebelum kamu sendiri memilih foldernya di aplikasi. Kamu bisa memutuskannya kapan saja dari Pengaturan.</p>
+
+  <h2>4. Berapa lama data disimpan</h2>
+  <p>Data di HP kamu tersimpan selama aplikasi terpasang. Cadangan di Drive kamu tersimpan selama kamu tidak menghapusnya. Aplikasi tidak pernah menghapus cadanganmu sendiri.</p>
+
+  <h2>5. Cara menghapus datamu</h2>
+  <p>Kamu bisa menghapus seluruh datamu kapan saja:</p>
+  <ul>
+    <li><strong>Di HP:</strong> hapus data aplikasi lewat Pengaturan HP, atau hapus instalasi aplikasi.</li>
+    <li><strong>Di Drive:</strong> buka drive.google.com &gt; Pengaturan &gt; Kelola aplikasi &gt; CatatUang &gt; Hapus data aplikasi tersembunyi. Ini menghapus cadangan di folder tersembunyi.</li>
+    <li><strong>Folder jembatan:</strong> hapus folder <strong>CatatUang</strong> di Drive kamu seperti menghapus folder biasa.</li>
+    <li><strong>Cabut akses:</strong> di akun Google kamu, buka Keamanan &gt; Akses pihak ketiga, lalu cabut akses CatatUang.</li>
+  </ul>
+
+  <h2>6. Anak-anak</h2>
+  <p>CatatUang tidak ditujukan untuk anak di bawah 13 tahun, dan kami tidak mengumpulkan data dari anak-anak.</p>
+
+  <h2>7. Perubahan kebijakan ini</h2>
+  <p>Kalau kebijakan ini berubah, tanggal di atas akan diperbarui dan perubahan penting akan diumumkan di dalam aplikasi.</p>
+
+  <h2>8. Hubungi kami</h2>
+  <p>Untuk pertanyaan tentang kebijakan ini atau datamu, hubungi pengembang di <a href="mailto:hodieman575@gmail.com">hodieman575@gmail.com</a>.</p>
+
+  <p><a href="index.html">&larr; Kembali ke Beranda CatatUang</a></p>
+</main>
+<footer>
+  CatatUang &copy; 2026
+</footer>
+</body>
+</html>
